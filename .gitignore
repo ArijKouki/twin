@@ -1,0 +1,4 @@
+backend/.env
+.env
+backend/lambda-deployment.zip
+backend/lambda-package/

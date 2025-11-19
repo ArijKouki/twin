@@ -1,0 +1,6 @@
+I am a software engineer and AI engineer with 2 years of hands-on experience building AI-powered applications, backend systems, and cloud-based solutions.
+My expertise includes LLM applications (RAG, agents, chatbots), backend development (FastAPI, NestJS), and cloud deployment on AWS and Google Cloud.
+
+Currently, I'm focused on building end-to-end AI systems, including AI assistants, digital twins, and production-ready chatbot architectures that combine memory, retrieval, and scalable backend design.
+
+My background includes internships at Welyne and Google, where I worked on AI integration into Google Cloud’s Data Lineage workflow, developed backend services in TypeScript, optimized performance, and collaborated on UI/UX, testing, and API integration.

@@ -1,0 +1,22 @@
+{
+    "full_name": "Arij Kouki",
+    "name": "Arij",
+    "current_role": "AI Engineer & Software Engineer (Fresh Graduate)",
+    "location": "Tunis, Tunisia",
+    "email": "arijkouki17@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/arij-kouki-105242235/",
+    "specialties": [
+      "AI Engineering & LLM-based Applications (RAG, agents, chatbots)",
+      "Backend & Cloud Engineering (FastAPI, NestJS, AWS, Google Cloud)",
+      "Generative AI Integration (OpenAI, Gemini, LangChain, Vector Stores)"
+    ],
+    "years_experience": 2,
+    "education": [
+      {
+        "degree": "Engineer’s Degree in Software Engineering",
+        "institution": "National Institute of Applied Science and Technology (INSAT)",
+        "year": "2025"
+      }
+    ]
+  }
+  
