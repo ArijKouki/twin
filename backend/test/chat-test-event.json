@@ -1,0 +1,31 @@
+{
+    "version": "2.0",
+    "routeKey": "POST /chat",
+    "rawPath": "/chat",
+    "rawQueryString": "",
+    "headers": {
+      "accept": "application/json",
+      "content-type": "application/json",
+      "host": "localhost:9000"
+    },
+    "requestContext": {
+      "accountId": "123456789012",
+      "apiId": "test",
+      "domainName": "localhost",
+      "domainPrefix": "localhost",
+      "http": {
+        "method": "POST",
+        "path": "/chat",
+        "protocol": "HTTP/1.1",
+        "sourceIp": "127.0.0.1",
+        "userAgent": "curl/7.0"
+      },
+      "requestId": "test-request-id",
+      "routeKey": "POST /chat",
+      "stage": "$default",
+      "time": "09/Jan/2024:00:00:00 +0000",
+      "timeEpoch": 1704768000000
+    },
+    "body": "{\"message\":\"Hello\",\"session_id\":null}",
+    "isBase64Encoded": false
+  }
