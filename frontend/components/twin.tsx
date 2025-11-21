@@ -40,7 +40,7 @@ export default function Twin() {
         setIsLoading(true);
 
         try {
-            const response = await fetch('https://c6yyekggx3.execute-api.eu-west-3.amazonaws.com/chat', {
+            const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://c6yyekggx3.execute-api.eu-west-3.amazonaws.com'}/chat`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
